@@ -4,9 +4,9 @@ Static student exam site (HTML + JS, no build). It talks to the teacher's Google
 
 ## GitHub Pages (alternative host)
 Netlify and GitHub Pages can run side by side; both call the same Apps Script `/exec` URL.
-- **Address:** `https://<user>.github.io/csap-exams/` (public repo `csap-exams`, Pages from `main` / root).
+- **Address:** `https://secrtttshan3-collab.github.io/csap-exams/` (public repo `csap-exams`, Pages from `main` / root).
 - **Update the Pages site:** edit the files in the repo, then `git add . && git commit -m "update" && git push`. Wait a few minutes for the Pages deploy before testing.
-- **Test:** open `https://<user>.github.io/csap-exams/?exam=<exam id>` with a test exam.
+- **Test:** open `https://secrtttshan3-collab.github.io/csap-exams/?exam=<exam id>` with a test exam.
 - **Switch students over:** paste the Pages address in Teacher > Student site, only when no exam is running.
 - **Roll back:** paste the Netlify address back in Teacher > Student site.
 - `_headers` does not apply on Pages. The Pages copy has a referrer meta tag and a frame guard in `index.html` instead (no `nosniff`).
